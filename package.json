@@ -2,6 +2,7 @@
   "name": "soma-body-guide",
   "version": "1.0.0",
   "description": "SOMA — a premium, fully open guide to your body: 18 muscles, 89 exercises, 23 organs and 15 pain guides.",
+  "homepage": "https://bgrv.pages.dev",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

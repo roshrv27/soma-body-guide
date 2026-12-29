@@ -1,5 +1,7 @@
 # SOMA — The body, explained.
 
+**Live:** [bgrv.pages.dev](https://bgrv.pages.dev) · **Repo:** [roshrv27/soma-body-guide](https://github.com/roshrv27/soma-body-guide)
+
 A premium, fully open single-page field manual for the human body, built as a clearly superior alternative to [bodyguide.tech](https://bodyguide.tech/).
 
 - **18 muscles** — training recipe, form mistakes that stall progress, stretches, exercises, when it hurts
@@ -41,9 +43,11 @@ npm run preview   # serve the production build → http://localhost:4173
 
 ### Deploying
 
-Upload `dist/` to any static host with SPA fallback:
+**Live on Cloudflare Pages:** the `bgrv` project is linked to this GitHub repo's `main` branch — every push builds with `npm run build` (Node 22, set via `NODE_VERSION`) and publishes `dist/` to **https://bgrv.pages.dev**. `public/_redirects` (copied to `dist/_redirects`) supplies the SPA fallback. Pull requests get preview deployments.
 
-- **Netlify / Cloudflare Pages** — `public/_redirects` is already included and copied to `dist/_redirects` (`/* /index.html 200`). Zero config.
+To deploy elsewhere, upload `dist/` to any static host with SPA fallback:
+
+- **Netlify / Cloudflare Pages (direct upload)** — `public/_redirects` is already included and copied to `dist/_redirects` (`/* /index.html 200`). Zero config.
 - **Vercel** — add a rewrite of all paths to `/index.html`.
 - **nginx** — `try_files $uri $uri/ /index.html;`.
 - **Sub-path hosting** — set `base` in `vite.config.js` (e.g. `base: '/soma/'`); routes are client-side so the fallback still points at `index.html`.
